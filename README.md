@@ -1,4 +1,4 @@
-# Certified Red Team Professional (CRTP) - Exam Notes 🎯
+# Certified Red Team Professional (CRTP) - Lab Notes
 
 Welcome to my comprehensive note repository for the **Certified Red Team Professional (CRTP)** certification exam. 
 
@@ -30,12 +30,4 @@ The core of these notes is divided into 23 distinct Learning Objectives (LOs), c
 | **LO 21-23** | [LO21](LO21.md) \| [LO22](LO22.md) \| [LO23](LO23.md) |
 
 ---
-
-## 🛠️ Note Structure
-
-- All images referenced in the notes are stored locally in the `LO_images/` directory.
-- Image links have been formatted to support standard GitHub markdown rendering for seamless viewing on the web.
-- Code blocks, enumeration commands, and attack payloads are highlighted within individual files.
-
----
-*Happy Hacking!* 💻🛡️
+*Happy Hacking!* 
