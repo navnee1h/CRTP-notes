@@ -1,1 +1,1 @@
-![[LO_images/The Lab Environment.png]]
+![The Lab Environment.png](LO_images/The%20Lab%20Environment.png)

@@ -1,1 +1,1 @@
-![[LO_images/ACL_Mindmap.png]]
+![ACL_Mindmap.png](LO_images/ACL_Mindmap.png)
